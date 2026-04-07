@@ -1,0 +1,6 @@
+case_id,requirement_id,requirement_title,subsystem,method,status,owner,due_date,overdue,blocking_issue
+VER-004,REQ-004,Mission event audit trail retention,ground_segment,inspection,blocked,Deniz Yilmaz,2026-03-15,yes,Ground archive schema is waiting for approval
+VER-005,REQ-005,Safe degraded comms mode,autonomy,demonstration,blocked,Mert Acar,2026-03-28,yes,Field jammer range booking slipped
+VER-007,REQ-007,Operator alert display latency,ground_segment,demonstration,planned,Deniz Yilmaz,2026-03-20,yes,None
+VER-002,REQ-002,Alert relay latency,communications,test,in_work,Emre Kaya,2026-04-10,no,None
+VER-008,REQ-008,Geofence breach response,autonomy,test,in_work,Mert Acar,2026-04-15,no,None

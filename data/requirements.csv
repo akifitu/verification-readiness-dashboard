@@ -1,0 +1,10 @@
+id,title,subsystem,priority,verification_methods,status,owner,due_date
+REQ-001,Endurance in nominal mission,air_vehicle,critical,analysis;test,closed,Aylin Demir,2026-02-12
+REQ-002,Alert relay latency,communications,critical,test,in_work,Emre Kaya,2026-04-10
+REQ-003,Payload drop accuracy,payload,high,test;demonstration,closed,Selin Aras,2026-02-26
+REQ-004,Mission event audit trail retention,ground_segment,high,inspection;test,blocked,Deniz Yilmaz,2026-03-15
+REQ-005,Safe degraded comms mode,autonomy,critical,demonstration;test,blocked,Mert Acar,2026-03-28
+REQ-006,Battery thermal protection,power,critical,analysis;test,closed,Ece Gunes,2026-02-20
+REQ-007,Operator alert display latency,ground_segment,medium,demonstration,planned,Deniz Yilmaz,2026-03-20
+REQ-008,Geofence breach response,autonomy,high,test,in_work,Mert Acar,2026-04-15
+

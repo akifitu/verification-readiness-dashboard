@@ -1,0 +1,7 @@
+subsystem,total_requirements,closed_requirements,blocked_requirements,overdue_requirements,readiness_percent
+air_vehicle,1,1,0,0,100.0
+autonomy,2,0,1,1,0.0
+communications,1,0,0,0,0.0
+ground_segment,2,0,1,2,0.0
+payload,1,1,0,0,100.0
+power,1,1,0,0,100.0

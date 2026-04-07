@@ -1,0 +1,6 @@
+id,title,type,status,location,last_updated
+EVD-001,Endurance flight report,report,approved,reports/evidence/endurance-flight-report.pdf,2026-02-14
+EVD-002,Latency bench logs,log,in_review,reports/evidence/latency-bench-logs.csv,2026-04-05
+EVD-003,Payload accuracy demo video,media,approved,reports/evidence/payload-accuracy-demo.mp4,2026-02-27
+EVD-006,Battery thermal margin workbook,analysis,approved,reports/evidence/battery-thermal-margin.xlsx,2026-02-22
+

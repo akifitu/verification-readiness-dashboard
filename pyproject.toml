@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verification-readiness-dashboard"
+version = "0.1.0"
+description = "Portfolio-ready systems engineering verification readiness dashboard with validation and static HTML export."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Akif" }
+]
+keywords = [
+  "systems-engineering",
+  "verification",
+  "dashboard",
+  "readiness",
+  "portfolio"
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+[project.scripts]
+verification-dashboard = "verification_dashboard.cli:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

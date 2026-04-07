@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verification Readiness Dashboard</title>
+  <style>
+    :root {
+      --bg: #f4efe4;
+      --panel: rgba(255, 251, 243, 0.88);
+      --ink: #1f2a2e;
+      --muted: #5d6a6d;
+      --accent: #0f766e;
+      --accent-dark: #0b4f4a;
+      --warn: #b45309;
+      --danger: #991b1b;
+      --line: rgba(31, 42, 46, 0.12);
+      --shadow: 0 18px 40px rgba(23, 38, 44, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(15, 118, 110, 0.18), transparent 32%),
+        radial-gradient(circle at top right, rgba(180, 83, 9, 0.12), transparent 28%),
+        linear-gradient(180deg, #f8f4eb 0%, var(--bg) 100%);
+    }
+    main {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 56px;
+    }
+    .hero {
+      background: linear-gradient(135deg, rgba(15, 118, 110, 0.92), rgba(11, 79, 74, 0.92));
+      color: #f7f7f2;
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border-radius: 999px;
+      right: -80px;
+      top: -110px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    h1, h2 {
+      font-family: "Baskerville", "Georgia", serif;
+      margin: 0 0 12px;
+      letter-spacing: 0.02em;
+    }
+    p {
+      margin: 0;
+      line-height: 1.6;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 20px;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-note {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(6px);
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin: 24px 0 8px;
+    }
+    .metric-card, section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    .metric-card {
+      border-radius: 22px;
+      padding: 22px;
+      min-height: 132px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .metric-card span {
+      color: var(--muted);
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .metric-card strong {
+      font-size: 2rem;
+      color: var(--accent-dark);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+    section {
+      border-radius: 24px;
+      padding: 22px;
+      overflow: hidden;
+    }
+    .wide {
+      grid-column: 1 / -1;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .section-head span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    tr:last-child td {
+      border-bottom: 0;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .footnote {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (max-width: 860px) {
+      .hero-grid, .grid {
+        grid-template-columns: 1fr;
+      }
+      main {
+        width: min(100% - 18px, 1180px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1>Verification Readiness Dashboard</h1>
+          <p>Autonomous Emergency Supply Drone System review pack. This dashboard connects requirement status, verification progress, and evidence maturity for a review dated 2026-04-07.</p>
+        </div>
+        <div class="hero-note">
+          <h2>Review focus</h2>
+          <p>Surface blocked cases, overdue work, and subsystem readiness gaps before the next verification control board.</p>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <article class="metric-card"><span>Overall readiness</span><strong>37.5%</strong></article>
+<article class="metric-card"><span>Blocked cases</span><strong>2</strong></article>
+<article class="metric-card"><span>Overdue cases</span><strong>3</strong></article>
+<article class="metric-card"><span>Approved evidence</span><strong>3</strong></article>
+    </div>
+    <div class="grid">
+      <section>
+        <div class="section-head"><h2>Subsystem Readiness</h2><span>Requirement closure by subsystem</span></div>
+        <table><thead><tr><th>subsystem</th><th>total requirements</th><th>closed requirements</th><th>blocked requirements</th><th>overdue requirements</th><th>readiness percent</th></tr></thead><tbody><tr><td>air_vehicle</td><td>1</td><td>1</td><td>0</td><td>0</td><td>100.0</td></tr><tr><td>autonomy</td><td>2</td><td>0</td><td>1</td><td>1</td><td>0.0</td></tr><tr><td>communications</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0.0</td></tr><tr><td>ground_segment</td><td>2</td><td>0</td><td>1</td><td>2</td><td>0.0</td></tr><tr><td>payload</td><td>1</td><td>1</td><td>0</td><td>0</td><td>100.0</td></tr><tr><td>power</td><td>1</td><td>1</td><td>0</td><td>0</td><td>100.0</td></tr></tbody></table>
+      </section>
+      <section>
+        <div class="section-head"><h2>Method Breakdown</h2><span>Verification case health by method</span></div>
+        <table><thead><tr><th>method</th><th>total cases</th><th>closed cases</th><th>blocked cases</th><th>overdue cases</th></tr></thead><tbody><tr><td>analysis</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>demonstration</td><td>3</td><td>1</td><td>1</td><td>2</td></tr><tr><td>inspection</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>test</td><td>3</td><td>1</td><td>0</td><td>0</td></tr></tbody></table>
+      </section>
+      <section class="wide">
+        <div class="section-head"><h2>Open Items</h2><span>Blocked items are sorted first, then overdue work</span></div>
+        <table><thead><tr><th>case id</th><th>requirement id</th><th>subsystem</th><th>status</th><th>owner</th><th>due date</th><th>overdue</th><th>blocking issue</th></tr></thead><tbody><tr><td>VER-004</td><td>REQ-004</td><td>ground_segment</td><td>blocked</td><td>Deniz Yilmaz</td><td>2026-03-15</td><td>yes</td><td>Ground archive schema is waiting for approval</td></tr><tr><td>VER-005</td><td>REQ-005</td><td>autonomy</td><td>blocked</td><td>Mert Acar</td><td>2026-03-28</td><td>yes</td><td>Field jammer range booking slipped</td></tr><tr><td>VER-007</td><td>REQ-007</td><td>ground_segment</td><td>planned</td><td>Deniz Yilmaz</td><td>2026-03-20</td><td>yes</td><td>None</td></tr><tr><td>VER-002</td><td>REQ-002</td><td>communications</td><td>in_work</td><td>Emre Kaya</td><td>2026-04-10</td><td>no</td><td>None</td></tr><tr><td>VER-008</td><td>REQ-008</td><td>autonomy</td><td>in_work</td><td>Mert Acar</td><td>2026-04-15</td><td>no</td><td>None</td></tr></tbody></table>
+      </section>
+      <section class="wide">
+        <div class="section-head"><h2>Requirement Register</h2><span>One row per requirement</span></div>
+        <table><thead><tr><th>id</th><th>title</th><th>subsystem</th><th>status</th><th>owner</th><th>due date</th><th>case count</th><th>overdue</th></tr></thead><tbody><tr><td>REQ-001</td><td>Endurance in nominal mission</td><td>air_vehicle</td><td>closed</td><td>Aylin Demir</td><td>2026-02-12</td><td>1</td><td>no</td></tr><tr><td>REQ-002</td><td>Alert relay latency</td><td>communications</td><td>in_work</td><td>Emre Kaya</td><td>2026-04-10</td><td>1</td><td>no</td></tr><tr><td>REQ-003</td><td>Payload drop accuracy</td><td>payload</td><td>closed</td><td>Selin Aras</td><td>2026-02-26</td><td>1</td><td>no</td></tr><tr><td>REQ-004</td><td>Mission event audit trail retention</td><td>ground_segment</td><td>blocked</td><td>Deniz Yilmaz</td><td>2026-03-15</td><td>1</td><td>yes</td></tr><tr><td>REQ-005</td><td>Safe degraded comms mode</td><td>autonomy</td><td>blocked</td><td>Mert Acar</td><td>2026-03-28</td><td>1</td><td>yes</td></tr><tr><td>REQ-006</td><td>Battery thermal protection</td><td>power</td><td>closed</td><td>Ece Gunes</td><td>2026-02-20</td><td>1</td><td>no</td></tr><tr><td>REQ-007</td><td>Operator alert display latency</td><td>ground_segment</td><td>planned</td><td>Deniz Yilmaz</td><td>2026-03-20</td><td>1</td><td>yes</td></tr><tr><td>REQ-008</td><td>Geofence breach response</td><td>autonomy</td><td>in_work</td><td>Mert Acar</td><td>2026-04-15</td><td>1</td><td>no</td></tr></tbody></table>
+      </section>
+      <section>
+        <div class="section-head"><h2>Validation Errors</h2><span>Repository consistency issues</span></div>
+        <ul><li>None</li></ul>
+      </section>
+      <section>
+        <div class="section-head"><h2>Validation Warnings</h2><span>Non-fatal review observations</span></div>
+        <ul><li>None</li></ul>
+      </section>
+    </div>
+    <p class="footnote">Generated from CSV source data using the local CLI exporter. This artifact is intended for portfolio review, not operational use.</p>
+  </main>
+</body>
+</html>

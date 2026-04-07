@@ -1,0 +1,10 @@
+id,requirement_id,title,method,status,owner,due_date,evidence_id,blocking_issue
+VER-001,REQ-001,Nominal endurance flight test,test,closed,Aylin Demir,2026-02-12,EVD-001,
+VER-002,REQ-002,Telemetry and alert latency bench run,test,in_work,Emre Kaya,2026-04-10,EVD-002,
+VER-003,REQ-003,Payload release landing accuracy demo,demonstration,closed,Selin Aras,2026-02-26,EVD-003,
+VER-004,REQ-004,Archive retrieval and retention inspection,inspection,blocked,Deniz Yilmaz,2026-03-15,,Ground archive schema is waiting for approval
+VER-005,REQ-005,Backhaul loss degraded-mode demonstration,demonstration,blocked,Mert Acar,2026-03-28,,Field jammer range booking slipped
+VER-006,REQ-006,Battery pack thermal margin analysis,analysis,closed,Ece Gunes,2026-02-20,EVD-006,
+VER-007,REQ-007,Operator alert display timing demonstration,demonstration,planned,Deniz Yilmaz,2026-03-20,,
+VER-008,REQ-008,Geofence breach response flight test,test,in_work,Mert Acar,2026-04-15,,
+
