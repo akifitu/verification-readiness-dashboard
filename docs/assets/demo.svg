@@ -1,0 +1,40 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" rx="24" fill="#08131F"/>
+  <rect x="28" y="28" width="1144" height="544" rx="20" fill="#0F172A" stroke="#334155"/>
+  <text x="64" y="86" fill="#F8FAFC" font-size="34" font-weight="700" font-family="Segoe UI, Arial, sans-serif">READINESS DASHBOARD</text>
+  <text x="64" y="124" fill="#94A3B8" font-size="20" font-family="Segoe UI, Arial, sans-serif">Closure metrics, evidence state, blocked work, and trend visibility.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="78" y="206" fill="#E2E8F0" font-size="18">Subsystem Ready</text>
+    <rect x="78" y="222" width="430" height="26" rx="13" fill="#1E293B"/>
+    <rect x="78" y="222" width="180" height="26" rx="13" fill="#0EA5E9">
+      <animate attributeName="width" values="180;310;382;350;400" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="78" y="290" fill="#E2E8F0" font-size="18">Evidence Complete</text>
+    <rect x="78" y="306" width="430" height="26" rx="13" fill="#1E293B"/>
+    <rect x="78" y="306" width="160" height="26" rx="13" fill="#14B8A6">
+      <animate attributeName="width" values="160;260;328;302;350" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="78" y="374" fill="#E2E8F0" font-size="18">Blocked Cases</text>
+    <rect x="78" y="390" width="430" height="26" rx="13" fill="#1E293B"/>
+    <rect x="78" y="390" width="84" height="26" rx="13" fill="#F59E0B">
+      <animate attributeName="width" values="84;122;96;70;104" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g>
+    <rect x="642" y="178" width="130" height="230" rx="20" fill="#0B1220"/>
+    <rect x="806" y="138" width="130" height="270" rx="20" fill="#0B1220"/>
+    <rect x="970" y="230" width="130" height="178" rx="20" fill="#0B1220"/>
+    <rect x="672" y="246" width="70" height="162" rx="12" fill="#14B8A6">
+      <animate attributeName="y" values="278;216;246;234;246" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="130;192;162;174;162" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="836" y="206" width="70" height="202" rx="12" fill="#0EA5E9">
+      <animate attributeName="y" values="232;172;206;190;206" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="176;236;202;218;202" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1000" y="278" width="70" height="130" rx="12" fill="#F59E0B">
+      <animate attributeName="y" values="294;252;278;266;278" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="114;156;130;142;130" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

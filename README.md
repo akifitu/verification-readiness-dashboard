@@ -1,8 +1,25 @@
 # Verification Readiness Dashboard
 
+<p align="center">
+  <img src="./docs/assets/cover.svg" alt="Verification Readiness Dashboard cover" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Static_HTML-0ea5e9?style=for-the-badge" alt="Static HTML" />
+  <img src="https://img.shields.io/badge/Evidence-0f766e?style=for-the-badge" alt="Evidence" />
+  <img src="https://img.shields.io/badge/Readiness-334155?style=for-the-badge" alt="Readiness" />
+</p>
+
 `Verification Readiness Dashboard` is a portfolio-focused systems engineering repository that tracks requirements, verification cases, evidence state, blocked items, and overdue work in a reviewer-friendly static dashboard.
 
 The case study models an **Autonomous Emergency Supply Drone System**. The repository shows how a systems engineer can connect requirement ownership, verification method, evidence maturity, and closure risk into one repeatable review pack.
+
+## Demo Preview
+
+<p align="center">
+  <img src="./docs/assets/demo.svg" alt="Verification Readiness Dashboard demo animation" width="100%" />
+</p>
 
 ## What This Repo Demonstrates
 
@@ -74,4 +91,3 @@ The validator checks:
 ## Why This Works In A Portfolio
 
 Reviewers can inspect the source data, understand the engineering story, and open the generated dashboard immediately. It shows systems thinking, status accounting, verification discipline, and software execution in one repo.
-
